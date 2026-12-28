@@ -1,0 +1,7 @@
+# Local configuration with Wi-Fi, mail password and phone numbers: never commit.
+# Copy the *.example.h files and fill them in locally.
+PowerTempMonitor/config_secrets.h
+PowerTempMonitor/config_users.h
+*.bin
+__pycache__/
+build/

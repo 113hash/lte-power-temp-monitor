@@ -1,0 +1,1 @@
+Shared C++ predicates: all assertions passed (temperature, water veto, power boundaries, contact order, retries, mail fallback, 3653 synthetic days).
